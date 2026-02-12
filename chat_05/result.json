@@ -1,0 +1,2195 @@
+{
+ "name": "ʳᵒᵗ ..4ng3l",
+ "type": "personal_chat",
+ "id": 7729832074,
+ "messages": [
+  {
+   "id": 186362,
+   "type": "message",
+   "date": "2025-01-07T16:07:00",
+   "date_unixtime": "1736258820",
+   "from": "paul",
+   "from_id": "user994528252",
+   "file": "stickers/-2147483648_-266182.webp",
+   "file_name": "-2147483648_-266182.webp",
+   "file_size": 130576,
+   "thumbnail": "stickers/-2147483648_-266182.webp_thumb.jpg",
+   "thumbnail_file_size": 10284,
+   "media_type": "sticker",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186363,
+   "type": "message",
+   "date": "2025-01-07T16:07:19",
+   "date_unixtime": "1736258839",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker.tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15728,
+   "thumbnail": "stickers/AnimatedSticker.tgs_thumb.jpg",
+   "thumbnail_file_size": 4200,
+   "media_type": "sticker",
+   "sticker_emoji": "🤤",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186369,
+   "type": "message",
+   "date": "2025-01-07T16:09:09",
+   "date_unixtime": "1736258949",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Дура, ты хоть в тайне держи что ц тебя второй аккаунт есть",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Дура, ты хоть в тайне держи что ц тебя второй аккаунт есть"
+    }
+   ]
+  },
+  {
+   "id": 186371,
+   "type": "message",
+   "date": "2025-01-07T16:09:17",
+   "date_unixtime": "1736258957",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Я говорю тебе, пригодится",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я говорю тебе, пригодится"
+    }
+   ]
+  },
+  {
+   "id": 186373,
+   "type": "message",
+   "date": "2025-01-07T16:09:32",
+   "date_unixtime": "1736258972",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "Что",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Что"
+    }
+   ]
+  },
+  {
+   "id": 186374,
+   "type": "message",
+   "date": "2025-01-07T16:09:34",
+   "date_unixtime": "1736258974",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "заткнесь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "заткнесь"
+    }
+   ]
+  },
+  {
+   "id": 186375,
+   "type": "message",
+   "date": "2025-01-07T16:09:41",
+   "date_unixtime": "1736258981",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186374,
+   "text": "Я ТЕБЕ ГОВОРЮ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я ТЕБЕ ГОВОРЮ"
+    }
+   ]
+  },
+  {
+   "id": 186376,
+   "type": "message",
+   "date": "2025-01-07T16:09:44",
+   "date_unixtime": "1736258984",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Могла бы помолчать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Могла бы помолчать"
+    }
+   ]
+  },
+  {
+   "id": 186378,
+   "type": "message",
+   "date": "2025-01-07T16:09:52",
+   "date_unixtime": "1736258992",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Очень пригодиться",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Очень пригодиться"
+    }
+   ]
+  },
+  {
+   "id": 186379,
+   "type": "message",
+   "date": "2025-01-07T16:10:12",
+   "date_unixtime": "1736259012",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "Втф",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Втф"
+    }
+   ]
+  },
+  {
+   "id": 186383,
+   "type": "message",
+   "date": "2025-01-07T16:10:29",
+   "date_unixtime": "1736259029",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Тише",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Тише"
+    }
+   ]
+  },
+  {
+   "id": 186384,
+   "type": "message",
+   "date": "2025-01-07T16:10:41",
+   "date_unixtime": "1736259041",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "У тебя раздвоение личности",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У тебя раздвоение личности"
+    }
+   ]
+  },
+  {
+   "id": 186385,
+   "type": "message",
+   "date": "2025-01-07T16:10:46",
+   "date_unixtime": "1736259046",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "?"
+    }
+   ]
+  },
+  {
+   "id": 186408,
+   "type": "message",
+   "date": "2025-01-07T16:13:52",
+   "date_unixtime": "1736259232",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "САША",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "САША"
+    }
+   ]
+  },
+  {
+   "id": 186409,
+   "type": "message",
+   "date": "2025-01-07T16:13:56",
+   "date_unixtime": "1736259236",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ТЫ ЯЕ СДЕЛАЛ ДЕБИЛ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ТЫ ЯЕ СДЕЛАЛ ДЕБИЛ"
+    }
+   ]
+  },
+  {
+   "id": 186410,
+   "type": "message",
+   "date": "2025-01-07T16:13:58",
+   "date_unixtime": "1736259238",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ДУРА СКИНЬ УЖЕ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ДУРА СКИНЬ УЖЕ"
+    }
+   ]
+  },
+  {
+   "id": 186411,
+   "type": "message",
+   "date": "2025-01-07T16:14:00",
+   "date_unixtime": "1736259240",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "Мне отвернуться?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Мне отвернуться?"
+    }
+   ]
+  },
+  {
+   "id": 186412,
+   "type": "message",
+   "date": "2025-01-07T16:14:02",
+   "date_unixtime": "1736259242",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЧТО СКИНУЬЬ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЧТО СКИНУЬЬ"
+    }
+   ]
+  },
+  {
+   "id": 186413,
+   "type": "message",
+   "date": "2025-01-07T16:14:06",
+   "date_unixtime": "1736259246",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186411,
+   "text": "желательно☺️",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "желательно☺️"
+    }
+   ]
+  },
+  {
+   "id": 186414,
+   "type": "message",
+   "date": "2025-01-07T16:14:06",
+   "date_unixtime": "1736259246",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186411,
+   "text": "Желательно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Желательно"
+    }
+   ]
+  },
+  {
+   "id": 186415,
+   "type": "message",
+   "date": "2025-01-07T16:14:11",
+   "date_unixtime": "1736259251",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186413,
+   "text": "СУДЬБА БЛЯ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "СУДЬБА БЛЯ"
+    }
+   ]
+  },
+  {
+   "id": 186416,
+   "type": "message",
+   "date": "2025-01-07T16:14:15",
+   "date_unixtime": "1736259255",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186415,
+   "text": "БЯДАХАХАХ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "БЯДАХАХАХ"
+    }
+   ]
+  },
+  {
+   "id": 186417,
+   "type": "message",
+   "date": "2025-01-07T16:14:15",
+   "date_unixtime": "1736259255",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker (1).tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15299,
+   "thumbnail": "stickers/AnimatedSticker (1).tgs_thumb.jpg",
+   "thumbnail_file_size": 3974,
+   "media_type": "sticker",
+   "sticker_emoji": "🍑",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186418,
+   "type": "message",
+   "date": "2025-01-07T16:14:19",
+   "date_unixtime": "1736259259",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker (1).tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15299,
+   "thumbnail": "stickers/AnimatedSticker (1).tgs_thumb.jpg",
+   "thumbnail_file_size": 3974,
+   "media_type": "sticker",
+   "sticker_emoji": "🍑",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186419,
+   "type": "message",
+   "date": "2025-01-07T16:14:19",
+   "date_unixtime": "1736259259",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker (1).tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15299,
+   "thumbnail": "stickers/AnimatedSticker (1).tgs_thumb.jpg",
+   "thumbnail_file_size": 3974,
+   "media_type": "sticker",
+   "sticker_emoji": "🍑",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186420,
+   "type": "message",
+   "date": "2025-01-07T16:14:20",
+   "date_unixtime": "1736259260",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker (1).tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15299,
+   "thumbnail": "stickers/AnimatedSticker (1).tgs_thumb.jpg",
+   "thumbnail_file_size": 3974,
+   "media_type": "sticker",
+   "sticker_emoji": "🍑",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186421,
+   "type": "message",
+   "date": "2025-01-07T16:14:20",
+   "date_unixtime": "1736259260",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker (1).tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15299,
+   "thumbnail": "stickers/AnimatedSticker (1).tgs_thumb.jpg",
+   "thumbnail_file_size": 3974,
+   "media_type": "sticker",
+   "sticker_emoji": "🍑",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186422,
+   "type": "message",
+   "date": "2025-01-07T16:14:20",
+   "date_unixtime": "1736259260",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker (1).tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15299,
+   "thumbnail": "stickers/AnimatedSticker (1).tgs_thumb.jpg",
+   "thumbnail_file_size": 3974,
+   "media_type": "sticker",
+   "sticker_emoji": "🍑",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186423,
+   "type": "message",
+   "date": "2025-01-07T16:14:23",
+   "date_unixtime": "1736259263",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ХАХААЗЗАП",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ХАХААЗЗАП"
+    }
+   ]
+  },
+  {
+   "id": 186424,
+   "type": "message",
+   "date": "2025-01-07T16:14:23",
+   "date_unixtime": "1736259263",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "рот",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "рот"
+    }
+   ]
+  },
+  {
+   "id": 186425,
+   "type": "message",
+   "date": "2025-01-07T16:14:25",
+   "date_unixtime": "1736259265",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЗААХАХХАХКК",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЗААХАХХАХКК"
+    }
+   ]
+  },
+  {
+   "id": 186426,
+   "type": "message",
+   "date": "2025-01-07T16:14:28",
+   "date_unixtime": "1736259268",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "СШАА",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "СШАА"
+    }
+   ]
+  },
+  {
+   "id": 186427,
+   "type": "message",
+   "date": "2025-01-07T16:14:36",
+   "date_unixtime": "1736259276",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Саша заткрис",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Саша заткрис"
+    }
+   ]
+  },
+  {
+   "id": 186428,
+   "type": "message",
+   "date": "2025-01-07T16:14:38",
+   "date_unixtime": "1736259278",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker (1).tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 15299,
+   "thumbnail": "stickers/AnimatedSticker (1).tgs_thumb.jpg",
+   "thumbnail_file_size": 3974,
+   "media_type": "sticker",
+   "sticker_emoji": "🍑",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186429,
+   "type": "message",
+   "date": "2025-01-07T16:14:43",
+   "date_unixtime": "1736259283",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "что тебе женя то ответил по итогу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "что тебе женя то ответил по итогу"
+    }
+   ]
+  },
+  {
+   "id": 186430,
+   "type": "message",
+   "date": "2025-01-07T16:17:27",
+   "date_unixtime": "1736259447",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Саша",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Саша"
+    }
+   ]
+  },
+  {
+   "id": 186431,
+   "type": "message",
+   "date": "2025-01-07T16:17:30",
+   "date_unixtime": "1736259450",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Скинь писю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Скинь писю"
+    }
+   ]
+  },
+  {
+   "id": 186432,
+   "type": "message",
+   "date": "2025-01-07T16:17:43",
+   "date_unixtime": "1736259463",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker (2).tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 14121,
+   "thumbnail": "stickers/AnimatedSticker (2).tgs_thumb.jpg",
+   "thumbnail_file_size": 4274,
+   "media_type": "sticker",
+   "sticker_emoji": "🏃‍♂️",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186433,
+   "type": "message",
+   "date": "2025-01-07T16:18:03",
+   "date_unixtime": "1736259483",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "нет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "нет"
+    }
+   ]
+  },
+  {
+   "id": 186434,
+   "type": "message",
+   "date": "2025-01-07T16:18:09",
+   "date_unixtime": "1736259489",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Саша орбузер",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Саша орбузер"
+    }
+   ]
+  },
+  {
+   "id": 186435,
+   "type": "message",
+   "date": "2025-01-07T16:18:19",
+   "date_unixtime": "1736259499",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "САША ДА ИДИ ТЫ СЮДА",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "САША ДА ИДИ ТЫ СЮДА"
+    }
+   ]
+  },
+  {
+   "id": 186436,
+   "type": "message",
+   "date": "2025-01-07T16:18:19",
+   "date_unixtime": "1736259499",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "соси",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "соси"
+    }
+   ]
+  },
+  {
+   "id": 186437,
+   "type": "message",
+   "date": "2025-01-07T16:18:50",
+   "date_unixtime": "1736259530",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Саша",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Саша"
+    }
+   ]
+  },
+  {
+   "id": 186438,
+   "type": "message",
+   "date": "2025-01-07T16:18:52",
+   "date_unixtime": "1736259532",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Сюда иди",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Сюда иди"
+    }
+   ]
+  },
+  {
+   "id": 186439,
+   "type": "message",
+   "date": "2025-01-07T16:18:55",
+   "date_unixtime": "1736259535",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Дебил кончен",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Дебил кончен"
+    }
+   ]
+  },
+  {
+   "id": 186440,
+   "type": "message",
+   "date": "2025-01-07T16:18:59",
+   "date_unixtime": "1736259539",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/AnimatedSticker (3).tgs",
+   "file_name": "AnimatedSticker.tgs",
+   "file_size": 12727,
+   "thumbnail": "stickers/AnimatedSticker (3).tgs_thumb.jpg",
+   "thumbnail_file_size": 4448,
+   "media_type": "sticker",
+   "sticker_emoji": "😨",
+   "mime_type": "application/x-tgsticker",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186441,
+   "type": "message",
+   "date": "2025-01-07T16:19:10",
+   "date_unixtime": "1736259550",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Саша приди сюда",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Саша приди сюда"
+    }
+   ]
+  },
+  {
+   "id": 186442,
+   "type": "message",
+   "date": "2025-01-07T16:19:53",
+   "date_unixtime": "1736259593",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "САША",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "САША"
+    }
+   ]
+  },
+  {
+   "id": 186443,
+   "type": "message",
+   "date": "2025-01-07T16:19:55",
+   "date_unixtime": "1736259595",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Женя отвеьил",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Женя отвеьил"
+    }
+   ]
+  },
+  {
+   "id": 186444,
+   "type": "message",
+   "date": "2025-01-07T16:19:58",
+   "date_unixtime": "1736259598",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ДА",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ДА"
+    }
+   ]
+  },
+  {
+   "id": 186445,
+   "type": "message",
+   "date": "2025-01-07T16:20:00",
+   "date_unixtime": "1736259600",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЧТО",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЧТО"
+    }
+   ]
+  },
+  {
+   "id": 186446,
+   "type": "message",
+   "date": "2025-01-07T16:20:01",
+   "date_unixtime": "1736259601",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЧТЧО",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЧТЧО"
+    }
+   ]
+  },
+  {
+   "id": 186447,
+   "type": "message",
+   "date": "2025-01-07T16:20:13",
+   "date_unixtime": "1736259613",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ОН КОРОЧЕ СОГЛАСТЛСЧ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ОН КОРОЧЕ СОГЛАСТЛСЧ"
+    }
+   ]
+  },
+  {
+   "id": 186448,
+   "type": "message",
+   "date": "2025-01-07T16:20:17",
+   "date_unixtime": "1736259617",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ПРИКИНЬ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ПРИКИНЬ"
+    }
+   ]
+  },
+  {
+   "id": 186449,
+   "type": "message",
+   "date": "2025-01-07T16:20:19",
+   "date_unixtime": "1736259619",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186447,
+   "text": "ДА?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ДА?"
+    }
+   ]
+  },
+  {
+   "id": 186450,
+   "type": "message",
+   "date": "2025-01-07T16:20:20",
+   "date_unixtime": "1736259620",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "БЛЯТЬ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "БЛЯТЬ"
+    }
+   ]
+  },
+  {
+   "id": 186451,
+   "type": "message",
+   "date": "2025-01-07T16:20:21",
+   "date_unixtime": "1736259621",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЯЕ ОЬВКТИЬЬ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЯЕ ОЬВКТИЬЬ"
+    }
+   ]
+  },
+  {
+   "id": 186452,
+   "type": "message",
+   "date": "2025-01-07T16:20:23",
+   "date_unixtime": "1736259623",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186449,
+   "text": "ДА",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ДА"
+    }
+   ]
+  },
+  {
+   "id": 186453,
+   "type": "message",
+   "date": "2025-01-07T16:20:31",
+   "date_unixtime": "1736259631",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "СКИНТЕМЦ ЭТОТ АККАУНТ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "СКИНТЕМЦ ЭТОТ АККАУНТ"
+    }
+   ]
+  },
+  {
+   "id": 186454,
+   "type": "message",
+   "date": "2025-01-07T16:20:35",
+   "date_unixtime": "1736259635",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Я БУДУ С НИМ ОБЩАТЬСЯ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я БУДУ С НИМ ОБЩАТЬСЯ"
+    }
+   ]
+  },
+  {
+   "id": 186455,
+   "type": "message",
+   "date": "2025-01-07T16:20:36",
+   "date_unixtime": "1736259636",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "САША",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "САША"
+    }
+   ]
+  },
+  {
+   "id": 186456,
+   "type": "message",
+   "date": "2025-01-07T16:20:39",
+   "date_unixtime": "1736259639",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ТЫ ЯЕ НАДЕЛАЛА",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ТЫ ЯЕ НАДЕЛАЛА"
+    }
+   ]
+  },
+  {
+   "id": 186457,
+   "type": "message",
+   "date": "2025-01-07T16:20:40",
+   "date_unixtime": "1736259640",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "БЫСТРО",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "БЫСТРО"
+    }
+   ]
+  },
+  {
+   "id": 186458,
+   "type": "message",
+   "date": "2025-01-07T16:20:42",
+   "date_unixtime": "1736259642",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЧЕ ЗВ ТАКОЕ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЧЕ ЗВ ТАКОЕ"
+    }
+   ]
+  },
+  {
+   "id": 186459,
+   "type": "message",
+   "date": "2025-01-07T16:20:46",
+   "date_unixtime": "1736259646",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "БЫСТРО",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "БЫСТРО"
+    }
+   ]
+  },
+  {
+   "id": 186460,
+   "type": "message",
+   "date": "2025-01-07T16:20:51",
+   "date_unixtime": "1736259651",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186459,
+   "text": "Не скину",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не скину"
+    }
+   ]
+  },
+  {
+   "id": 186461,
+   "type": "message",
+   "date": "2025-01-07T16:20:52",
+   "date_unixtime": "1736259652",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЭТОТ АККАУНТ ЕМУ СКТНБ ИДИОТКА",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЭТОТ АККАУНТ ЕМУ СКТНБ ИДИОТКА"
+    }
+   ]
+  },
+  {
+   "id": 186462,
+   "type": "message",
+   "date": "2025-01-07T16:20:54",
+   "date_unixtime": "1736259654",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Я с н м буду общаца",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я с н м буду общаца"
+    }
+   ]
+  },
+  {
+   "id": 186463,
+   "type": "message",
+   "date": "2025-01-07T16:20:58",
+   "date_unixtime": "1736259658",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Че писаьб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Че писаьб"
+    }
+   ]
+  },
+  {
+   "id": 186464,
+   "type": "message",
+   "date": "2025-01-07T16:20:59",
+   "date_unixtime": "1736259659",
+   "edited": "2025-01-07T16:21:02",
+   "edited_unixtime": "1736259662",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Я БУДУ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я БУДУ"
+    }
+   ]
+  },
+  {
+   "id": 186465,
+   "type": "message",
+   "date": "2025-01-07T16:21:09",
+   "date_unixtime": "1736259669",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/sticker.webp",
+   "file_name": "sticker.webp",
+   "file_size": 25070,
+   "thumbnail": "stickers/sticker.webp_thumb.jpg",
+   "thumbnail_file_size": 13476,
+   "media_type": "sticker",
+   "sticker_emoji": "🎹",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186466,
+   "type": "message",
+   "date": "2025-01-07T16:21:15",
+   "date_unixtime": "1736259675",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "НЕЬ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "НЕЬ"
+    }
+   ]
+  },
+  {
+   "id": 186467,
+   "type": "message",
+   "date": "2025-01-07T16:21:22",
+   "date_unixtime": "1736259682",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЯЕ ПИЧАТЬ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЯЕ ПИЧАТЬ"
+    }
+   ]
+  },
+  {
+   "id": 186468,
+   "type": "message",
+   "date": "2025-01-07T16:21:27",
+   "date_unixtime": "1736259687",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ДУРА",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ДУРА"
+    }
+   ]
+  },
+  {
+   "id": 186469,
+   "type": "message",
+   "date": "2025-01-07T16:21:29",
+   "date_unixtime": "1736259689",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "я ему щас сам напишу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я ему щас сам напишу"
+    }
+   ]
+  },
+  {
+   "id": 186470,
+   "type": "message",
+   "date": "2025-01-07T16:21:33",
+   "date_unixtime": "1736259693",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "НЕТ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "НЕТ"
+    }
+   ]
+  },
+  {
+   "id": 186471,
+   "type": "message",
+   "date": "2025-01-07T16:21:36",
+   "date_unixtime": "1736259696",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЧЕ ПИСАЬ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЧЕ ПИСАЬ"
+    }
+   ]
+  },
+  {
+   "id": 186472,
+   "type": "message",
+   "date": "2025-01-07T16:22:12",
+   "date_unixtime": "1736259732",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "Монолог",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Монолог"
+    }
+   ]
+  },
+  {
+   "id": 186482,
+   "type": "message",
+   "date": "2025-01-07T16:27:55",
+   "date_unixtime": "1736260075",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186472,
+   "text": "ДА",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ДА"
+    }
+   ]
+  },
+  {
+   "id": 186483,
+   "type": "message",
+   "date": "2025-01-07T16:27:55",
+   "date_unixtime": "1736260075",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Ьялт",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ьялт"
+    }
+   ]
+  },
+  {
+   "id": 186484,
+   "type": "message",
+   "date": "2025-01-07T16:27:55",
+   "date_unixtime": "1736260075",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Что происходит",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Что происходит"
+    }
+   ]
+  },
+  {
+   "id": 186485,
+   "type": "message",
+   "date": "2025-01-07T16:28:52",
+   "date_unixtime": "1736260132",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "Со мной ангел разговаривает охует",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Со мной ангел разговаривает охует"
+    }
+   ]
+  },
+  {
+   "id": 186487,
+   "type": "message",
+   "date": "2025-01-07T16:29:18",
+   "date_unixtime": "1736260158",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186485,
+   "text": "я выше ангела",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "я выше ангела"
+    }
+   ]
+  },
+  {
+   "id": 186488,
+   "type": "message",
+   "date": "2025-01-07T16:29:19",
+   "date_unixtime": "1736260159",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ты забыл",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ты забыл"
+    }
+   ]
+  },
+  {
+   "id": 186489,
+   "type": "message",
+   "date": "2025-01-07T16:29:25",
+   "date_unixtime": "1736260165",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "глупый бля",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "глупый бля"
+    }
+   ]
+  },
+  {
+   "id": 186490,
+   "type": "message",
+   "date": "2025-01-07T16:29:25",
+   "date_unixtime": "1736260165",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "САША",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "САША"
+    }
+   ]
+  },
+  {
+   "id": 186491,
+   "type": "message",
+   "date": "2025-01-07T16:29:28",
+   "date_unixtime": "1736260168",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Че с ником",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Че с ником"
+    }
+   ]
+  },
+  {
+   "id": 186492,
+   "type": "message",
+   "date": "2025-01-07T16:29:34",
+   "date_unixtime": "1736260174",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186490,
+   "text": "все я тебя убью",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "все я тебя убью"
+    }
+   ]
+  },
+  {
+   "id": 186493,
+   "type": "message",
+   "date": "2025-01-07T16:29:55",
+   "date_unixtime": "1736260195",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ВСЕ Я ТЕБЯ УБЬЮ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ВСЕ Я ТЕБЯ УБЬЮ"
+    }
+   ]
+  },
+  {
+   "id": 186494,
+   "type": "message",
+   "date": "2025-01-07T16:30:01",
+   "date_unixtime": "1736260201",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "САША",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "САША"
+    }
+   ]
+  },
+  {
+   "id": 186495,
+   "type": "message",
+   "date": "2025-01-07T16:30:06",
+   "date_unixtime": "1736260206",
+   "edited": "2025-01-07T16:30:08",
+   "edited_unixtime": "1736260208",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "НЕ МЕНЯЙ АККАУНТ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "НЕ МЕНЯЙ АККАУНТ"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "💋",
+      "recent": [
+       {
+        "from": "ʳᵒᵗ ..4ng3l",
+        "from_id": "user7729832074",
+        "date": "2025-01-07T16:30:08"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 186496,
+   "type": "message",
+   "date": "2025-01-07T16:30:11",
+   "date_unixtime": "1736260211",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186495,
+   "text": "так надо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "так надо"
+    }
+   ]
+  },
+  {
+   "id": 186497,
+   "type": "message",
+   "date": "2025-01-07T16:30:13",
+   "date_unixtime": "1736260213",
+   "edited": "2025-01-07T16:30:15",
+   "edited_unixtime": "1736260215",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "не забывай ч кем мы тут общаеммч",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "не забывай ч кем мы тут общаеммч"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "💋",
+      "recent": [
+       {
+        "from": "ʳᵒᵗ ..4ng3l",
+        "from_id": "user7729832074",
+        "date": "2025-01-07T16:30:15"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 186498,
+   "type": "message",
+   "date": "2025-01-07T16:30:18",
+   "date_unixtime": "1736260218",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "дебил",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "дебил"
+    }
+   ]
+  },
+  {
+   "id": 186499,
+   "type": "message",
+   "date": "2025-01-07T16:30:20",
+   "date_unixtime": "1736260220",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186497,
+   "text": "ну а шо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну а шо"
+    }
+   ]
+  },
+  {
+   "id": 186500,
+   "type": "message",
+   "date": "2025-01-07T16:30:26",
+   "date_unixtime": "1736260226",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "По такому нику нас спалят блять",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "По такому нику нас спалят блять"
+    }
+   ]
+  },
+  {
+   "id": 186501,
+   "type": "message",
+   "date": "2025-01-07T16:30:28",
+   "date_unixtime": "1736260228",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "зачем",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "зачем"
+    }
+   ]
+  },
+  {
+   "id": 186502,
+   "type": "message",
+   "date": "2025-01-07T16:30:55",
+   "date_unixtime": "1736260255",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "каоче я пошел писать жене",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "каоче я пошел писать жене"
+    }
+   ]
+  },
+  {
+   "id": 186503,
+   "type": "message",
+   "date": "2025-01-07T16:31:16",
+   "date_unixtime": "1736260276",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Пиши",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Пиши"
+    }
+   ]
+  },
+  {
+   "id": 186504,
+   "type": "message",
+   "date": "2025-01-07T16:31:19",
+   "date_unixtime": "1736260279",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Но не тут",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Но не тут"
+    }
+   ]
+  },
+  {
+   "id": 186505,
+   "type": "message",
+   "date": "2025-01-07T16:31:22",
+   "date_unixtime": "1736260282",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "А то нас спалят",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А то нас спалят"
+    }
+   ]
+  },
+  {
+   "id": 186506,
+   "type": "message",
+   "date": "2025-01-07T16:32:02",
+   "date_unixtime": "1736260322",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "А ГДЕ 😭",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А ГДЕ 😭"
+    }
+   ]
+  },
+  {
+   "id": 186507,
+   "type": "message",
+   "date": "2025-01-07T16:32:10",
+   "date_unixtime": "1736260330",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ОН МЕНЯ НА ТОМ АККАУНТЕ ЗАБЛОКИРОВАЛ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ОН МЕНЯ НА ТОМ АККАУНТЕ ЗАБЛОКИРОВАЛ"
+    }
+   ]
+  },
+  {
+   "id": 186508,
+   "type": "message",
+   "date": "2025-01-07T16:32:29",
+   "date_unixtime": "1736260349",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "НУ ТАК НЕ ПИШИ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "НУ ТАК НЕ ПИШИ"
+    }
+   ]
+  },
+  {
+   "id": 186509,
+   "type": "message",
+   "date": "2025-01-07T16:32:31",
+   "date_unixtime": "1736260351",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Скажи ве атчат",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Скажи ве атчат"
+    }
+   ]
+  },
+  {
+   "id": 186510,
+   "type": "message",
+   "date": "2025-01-07T16:32:35",
+   "date_unixtime": "1736260355",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "И я напишу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "И я напишу"
+    }
+   ]
+  },
+  {
+   "id": 186511,
+   "type": "message",
+   "date": "2025-01-07T16:32:43",
+   "date_unixtime": "1736260363",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186508,
+   "text": "а почаму",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а почаму"
+    }
+   ]
+  },
+  {
+   "id": 186512,
+   "type": "message",
+   "date": "2025-01-07T16:32:52",
+   "date_unixtime": "1736260372",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/sticker (1).webp",
+   "file_name": "sticker.webp",
+   "file_size": 22752,
+   "thumbnail": "stickers/sticker (1).webp_thumb.jpg",
+   "thumbnail_file_size": 12508,
+   "media_type": "sticker",
+   "sticker_emoji": "🎹",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186513,
+   "type": "message",
+   "date": "2025-01-07T16:32:59",
+   "date_unixtime": "1736260379",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186511,
+   "text": "Да это странно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да это странно"
+    }
+   ]
+  },
+  {
+   "id": 186514,
+   "type": "message",
+   "date": "2025-01-07T16:33:00",
+   "date_unixtime": "1736260380",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "дурооо",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "дурооо"
+    }
+   ]
+  },
+  {
+   "id": 186515,
+   "type": "message",
+   "date": "2025-01-07T16:33:03",
+   "date_unixtime": "1736260383",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186513,
+   "text": "ПОЧАИ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ПОЧАИ"
+    }
+   ]
+  },
+  {
+   "id": 186516,
+   "type": "message",
+   "date": "2025-01-07T16:33:03",
+   "date_unixtime": "1736260383",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Когда тебе пишут познакомиться",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Когда тебе пишут познакомиться"
+    }
+   ]
+  },
+  {
+   "id": 186517,
+   "type": "message",
+   "date": "2025-01-07T16:33:11",
+   "date_unixtime": "1736260391",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Два чела подряд",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Два чела подряд"
+    }
+   ]
+  },
+  {
+   "id": 186518,
+   "type": "message",
+   "date": "2025-01-07T16:33:19",
+   "date_unixtime": "1736260399",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ну так у меня другая ситуация!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну так у меня другая ситуация!"
+    }
+   ]
+  },
+  {
+   "id": 186519,
+   "type": "message",
+   "date": "2025-01-07T16:33:27",
+   "date_unixtime": "1736260407",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "здравствуйте, вы не против познакомиться? мы с подругой по приколу писали юзы и нашли вас если вы не против конечно😏",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "здравствуйте, вы не против познакомиться? мы с подругой по приколу писали юзы и нашли вас если вы не против конечно😏"
+    }
+   ]
+  },
+  {
+   "id": 186520,
+   "type": "message",
+   "date": "2025-01-07T16:33:28",
+   "date_unixtime": "1736260408",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "А какая",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "А какая"
+    }
+   ]
+  },
+  {
+   "id": 186523,
+   "type": "message",
+   "date": "2025-01-07T16:33:40",
+   "date_unixtime": "1736260420",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186519,
+   "text": "ДВА ЧЕЛОВЕКА ПИШУТ ПОЗНАКОМИТЬСЯ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ДВА ЧЕЛОВЕКА ПИШУТ ПОЗНАКОМИТЬСЯ"
+    }
+   ]
+  },
+  {
+   "id": 186524,
+   "type": "message",
+   "date": "2025-01-07T16:33:42",
+   "date_unixtime": "1736260422",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/sticker (2).webp",
+   "file_name": "sticker.webp",
+   "file_size": 13674,
+   "thumbnail": "stickers/sticker (2).webp_thumb.jpg",
+   "thumbnail_file_size": 7694,
+   "media_type": "sticker",
+   "sticker_emoji": "🪽",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186525,
+   "type": "message",
+   "date": "2025-01-07T16:33:43",
+   "date_unixtime": "1736260423",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Это странно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Это странно"
+    }
+   ]
+  },
+  {
+   "id": 186526,
+   "type": "message",
+   "date": "2025-01-07T16:33:46",
+   "date_unixtime": "1736260426",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Дебилка",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Дебилка"
+    }
+   ]
+  },
+  {
+   "id": 186527,
+   "type": "message",
+   "date": "2025-01-07T16:33:47",
+   "date_unixtime": "1736260427",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186523,
+   "text": "НУУУ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "НУУУ"
+    }
+   ]
+  },
+  {
+   "id": 186528,
+   "type": "message",
+   "date": "2025-01-07T16:33:52",
+   "date_unixtime": "1736260432",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "🙄",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🙄"
+    }
+   ]
+  },
+  {
+   "id": 186529,
+   "type": "message",
+   "date": "2025-01-07T16:33:56",
+   "date_unixtime": "1736260436",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186527,
+   "text": "ЭТО СТРАННО",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЭТО СТРАННО"
+    }
+   ]
+  },
+  {
+   "id": 186530,
+   "type": "message",
+   "date": "2025-01-07T16:33:58",
+   "date_unixtime": "1736260438",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "может просто совпадение знаеш",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "может просто совпадение знаеш"
+    }
+   ]
+  },
+  {
+   "id": 186531,
+   "type": "message",
+   "date": "2025-01-07T16:34:00",
+   "date_unixtime": "1736260440",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Скажи че писать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Скажи че писать"
+    }
+   ]
+  },
+  {
+   "id": 186532,
+   "type": "message",
+   "date": "2025-01-07T16:34:06",
+   "date_unixtime": "1736260446",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186530,
+   "text": "Кто тебе поверит ьля",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кто тебе поверит ьля"
+    }
+   ]
+  },
+  {
+   "id": 186533,
+   "type": "message",
+   "date": "2025-01-07T16:34:13",
+   "date_unixtime": "1736260453",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "ЕМУ 20,А НЕ 10",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ЕМУ 20,А НЕ 10"
+    }
+   ]
+  },
+  {
+   "id": 186534,
+   "type": "message",
+   "date": "2025-01-07T16:34:18",
+   "date_unixtime": "1736260458",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186531,
+   "text": "кароче знакомься от моего лица",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "кароче знакомься от моего лица"
+    }
+   ]
+  },
+  {
+   "id": 186535,
+   "type": "message",
+   "date": "2025-01-07T16:34:18",
+   "date_unixtime": "1736260458",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Ща даже 10 летний поципт",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ща даже 10 летний поципт"
+    }
+   ]
+  },
+  {
+   "id": 186536,
+   "type": "message",
+   "date": "2025-01-07T16:34:23",
+   "date_unixtime": "1736260463",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186533,
+   "text": "БДПХТХТХАХ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "БДПХТХТХАХ"
+    }
+   ]
+  },
+  {
+   "id": 186537,
+   "type": "message",
+   "date": "2025-01-07T16:34:28",
+   "date_unixtime": "1736260468",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186534,
+   "text": "как",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "как"
+    }
+   ]
+  },
+  {
+   "id": 186538,
+   "type": "message",
+   "date": "2025-01-07T16:34:34",
+   "date_unixtime": "1736260474",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186534,
+   "text": "Саша 12 лет НЕ МАЛЬЧИК Я ТЯ УМОЛЯБ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Саша 12 лет НЕ МАЛЬЧИК Я ТЯ УМОЛЯБ"
+    }
+   ]
+  },
+  {
+   "id": 186539,
+   "type": "message",
+   "date": "2025-01-07T16:34:39",
+   "date_unixtime": "1736260479",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "но мест он его✅",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "но мест он его✅"
+    }
+   ]
+  },
+  {
+   "id": 186540,
+   "type": "message",
+   "date": "2025-01-07T16:34:50",
+   "date_unixtime": "1736260490",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "file": "stickers/sticker (3).webp",
+   "file_name": "sticker.webp",
+   "file_size": 14718,
+   "thumbnail": "stickers/sticker (3).webp_thumb.jpg",
+   "thumbnail_file_size": 7286,
+   "media_type": "sticker",
+   "sticker_emoji": "🪽",
+   "mime_type": "image/webp",
+   "width": 512,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 186541,
+   "type": "message",
+   "date": "2025-01-07T16:35:08",
+   "date_unixtime": "1736260508",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "reply_to_message_id": 186538,
+   "text": "Какие 12",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Какие 12"
+    }
+   ]
+  },
+  {
+   "id": 186542,
+   "type": "message",
+   "date": "2025-01-07T16:35:13",
+   "date_unixtime": "1736260513",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Давай хоть возраст поменяеи",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Давай хоть возраст поменяеи"
+    }
+   ]
+  },
+  {
+   "id": 186543,
+   "type": "message",
+   "date": "2025-01-07T16:38:09",
+   "date_unixtime": "1736260689",
+   "from": "ʳᵒᵗ ..4ng3l",
+   "from_id": "user7729832074",
+   "text": "Ну он не дебил ж",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ну он не дебил ж"
+    }
+   ]
+  }
+ ]
+}
