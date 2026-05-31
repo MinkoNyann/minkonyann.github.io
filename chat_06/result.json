@@ -1,0 +1,175 @@
+{
+ "name": "B11ldMeep. #dilfhunter",
+ "type": "personal_chat",
+ "id": 1958475679,
+ "messages": [
+  {
+   "id": 336341,
+   "type": "message",
+   "date": "2026-05-31T02:46:31",
+   "date_unixtime": "1780184791",
+   "from": "B11ldMeep. #dilfhunter",
+   "from_id": "user1958475679",
+   "text": "давай ролить",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "давай ролить"
+    }
+   ]
+  },
+  {
+   "id": 336346,
+   "type": "message",
+   "date": "2026-05-31T04:24:10",
+   "date_unixtime": "1780190650",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "ты ебанушка",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ты ебанушка"
+    }
+   ]
+  },
+  {
+   "id": 336347,
+   "type": "message",
+   "date": "2026-05-31T11:31:09",
+   "date_unixtime": "1780216269",
+   "from": "B11ldMeep. #dilfhunter",
+   "from_id": "user1958475679",
+   "text": "тебе аккаунт удалили ты порно рассылаешь",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "тебе аккаунт удалили ты порно рассылаешь"
+    }
+   ]
+  },
+  {
+   "id": 336348,
+   "type": "message",
+   "date": "2026-05-31T11:31:25",
+   "date_unixtime": "1780216285",
+   "from": "B11ldMeep. #dilfhunter",
+   "from_id": "user1958475679",
+   "reply_to_message_id": 336346,
+   "text": "ты странный паренек мизантроп, который учится в классе и хочет устроить скулшут",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ты странный паренек мизантроп, который учится в классе и хочет устроить скулшут"
+    }
+   ]
+  },
+  {
+   "id": 336361,
+   "type": "message",
+   "date": "2026-05-31T12:49:52",
+   "date_unixtime": "1780220992",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "давай",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "давай"
+    }
+   ]
+  },
+  {
+   "id": 336362,
+   "type": "message",
+   "date": "2026-05-31T12:50:47",
+   "date_unixtime": "1780221047",
+   "edited": "2026-05-31T12:50:52",
+   "edited_unixtime": "1780221052",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "ты 14 летний инцел без друзей с гнилыми зубами который не моется третий месяц и наяривает каждую ночь на шота порно",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ты 14 летний инцел без друзей с гнилыми зубами который не моется третий месяц и наяривает каждую ночь на шота порно"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "stickers/AnimatedSticker.tgs",
+      "recent": [
+       {
+        "from": "B11ldMeep. #dilfhunter",
+        "from_id": "user1958475679",
+        "date": "2026-05-31T12:50:52"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 336363,
+   "type": "message",
+   "date": "2026-05-31T12:50:54",
+   "date_unixtime": "1780221054",
+   "from": "B11ldMeep. #dilfhunter",
+   "from_id": "user1958475679",
+   "reply_to_message_id": 336362,
+   "text": "ФУХ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ФУХ"
+    }
+   ]
+  },
+  {
+   "id": 336365,
+   "type": "message",
+   "date": "2026-05-31T12:51:00",
+   "date_unixtime": "1780221060",
+   "from": "B11ldMeep. #dilfhunter",
+   "from_id": "user1958475679",
+   "text": "мне не 14 еще",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "мне не 14 еще"
+    }
+   ]
+  },
+  {
+   "id": 336366,
+   "type": "message",
+   "date": "2026-05-31T12:51:06",
+   "date_unixtime": "1780221066",
+   "from": "B11ldMeep. #dilfhunter",
+   "from_id": "user1958475679",
+   "text": "так что не я",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "так что не я"
+    }
+   ]
+  },
+  {
+   "id": 336367,
+   "type": "message",
+   "date": "2026-05-31T12:51:20",
+   "date_unixtime": "1780221080",
+   "from": "paul",
+   "from_id": "user994528252",
+   "text": "ну так отьебись",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ну так отьебись"
+    }
+   ]
+  }
+ ]
+}
